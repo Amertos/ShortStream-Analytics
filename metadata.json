@@ -1,0 +1,5 @@
+{
+  "name": "ShortStream Analytics",
+  "description": "A high-performance URL shortener simulator with real-time analytics, caching visualization, and clean aesthetics.",
+  "requestFramePermissions": []
+}
