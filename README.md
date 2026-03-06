@@ -130,5 +130,5 @@ graph TD
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by You. Distributed under the MIT License.</sub>
+  <sub>Built with ❤️ by AMER. Distributed under the MIT License.</sub>
 </div>
